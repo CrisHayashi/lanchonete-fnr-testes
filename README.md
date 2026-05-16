@@ -52,6 +52,12 @@ npm run client
 
 ---
 
+### Executar testes unitários
+
+```bash
+npm test
+```
+
 ## Endpoints da API (JSON Server)
 
 | Método | Rota              | Descrição                  |
@@ -98,9 +104,12 @@ fnr_teste_26/
 ├── index.html
 ├── vite.config.js
 ├── package.json
+├── babel.config.cjs     # Configuração Babel para testes Jest
+├── jest.config.cjs      # Configuração do ambiente de testes Jest
 └── src/
     ├── main.jsx
     ├── App.jsx
+    ├── setupTests.js     # Configurações globais dos testes unitários
     ├── theme.js          # Tema Material UI (laranja)
     ├── api/
     │   └── api.js        # Funções de chamada à API
@@ -109,8 +118,10 @@ fnr_teste_26/
     │   ├── OrderCard.jsx  # Card de exibição de pedido
     │   └── StatusChip.jsx # Chip colorido de status
     └── pages/
-        ├── OrdersPage.jsx    # Listagem de pedidos
-        └── NewOrderPage.jsx  # Formulário de novo pedido
+    │   ├── OrdersPage.jsx    # Listagem de pedidos
+    │   └── NewOrderPage.jsx  # Formulário de novo pedido
+    └── tests/
+        └── NewOrderPage.test.jsx    # Testes unitários da página de novo pedido
 ```
 
 ---
@@ -236,3 +247,46 @@ Os seguintes atributos estão disponíveis para uso em testes automatizados (Cyp
 - Cancelar um pedido e não confirmar → pedido mantido
 - Filtrar pedidos por status → apenas pedidos do status selecionado exibidos
 - Verificar se o total é calculado corretamente para múltiplos itens
+
+### Testes Funcionais Realizados
+
+Foram elaborados e executados:
+  - Casos de Teste (CT)
+  - Procedimentos de Teste (TP)
+  - Registro de Bugs
+  - Registro de Melhorias (ENH)
+
+### Bug Identificado
+
+BUG-001 — Contadores não atualizam em tempo real
+
+Foi identificada uma inconsistência na atualização dos contadores por status após alteração do pedido.
+
+Comportamento observado:
+  - Status do pedido atualiza corretamente;
+  - Chip de status atualiza;
+  - Contadores permanecem desatualizados até recarregar a página.
+
+### Testes Unitários Automatizados
+
+Além dos testes funcionais manuais, foram implementados testes unitários automatizados utilizando Jest e React Testing Library.
+
+Funcionalidades testadas
+
+✅ Renderização do campo Nome do Cliente
+✅ Digitação no campo Nome do Cliente
+✅ Renderização do botão Registrar Pedido
+✅ Validação de erro ao registrar sem dados obrigatórios
+
+
+
+## 👩‍💻 Projeto Acadêmico
+
+Sistema base desenvolvido para a disciplina de Testes de Software — Faculdade Nova Roma.
+
+Atividades realizadas por Cristiane Hayashi:
+- elaboração de casos de teste (CT);
+- elaboração de procedimentos de teste (TP);
+- identificação de bugs e melhorias (ENH);
+- implementação de testes unitários com Jest e React Testing Library;
+- documentação técnica e análise de QA.
