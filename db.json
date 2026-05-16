@@ -4,10 +4,18 @@
       "id": 1,
       "cliente": "João Silva",
       "itens": [
-        { "nome": "X-Burguer", "quantidade": 2, "preco": 18.5 },
-        { "nome": "Coca-Cola 350ml", "quantidade": 2, "preco": 6.0 }
+        {
+          "nome": "X-Burguer",
+          "quantidade": 2,
+          "preco": 18.5
+        },
+        {
+          "nome": "Coca-Cola 350ml",
+          "quantidade": 2,
+          "preco": 6
+        }
       ],
-      "total": 49.0,
+      "total": 49,
       "status": "pronto",
       "observacao": "Sem cebola no burguer",
       "criadoEm": "2026-04-30T10:00:00.000Z"
@@ -16,11 +24,19 @@
       "id": 2,
       "cliente": "Maria Oliveira",
       "itens": [
-        { "nome": "Pastel de Carne", "quantidade": 3, "preco": 8.0 },
-        { "nome": "Suco de Laranja", "quantidade": 1, "preco": 9.0 }
+        {
+          "nome": "Pastel de Carne",
+          "quantidade": 3,
+          "preco": 8
+        },
+        {
+          "nome": "Suco de Laranja",
+          "quantidade": 1,
+          "preco": 9
+        }
       ],
-      "total": 33.0,
-      "status": "preparando",
+      "total": 33,
+      "status": "entregue",
       "observacao": "",
       "criadoEm": "2026-04-30T10:15:00.000Z"
     },
@@ -28,27 +44,150 @@
       "id": 3,
       "cliente": "Carlos Souza",
       "itens": [
-        { "nome": "Coxinha", "quantidade": 4, "preco": 5.5 },
-        { "nome": "Água Mineral", "quantidade": 1, "preco": 3.5 }
+        {
+          "nome": "Coxinha",
+          "quantidade": 4,
+          "preco": 5.5
+        },
+        {
+          "nome": "Água Mineral",
+          "quantidade": 1,
+          "preco": 3.5
+        }
       ],
       "total": 25.5,
-      "status": "pendente",
+      "status": "entregue",
       "observacao": "Entregar na mesa 5",
       "criadoEm": "2026-04-30T10:30:00.000Z"
+    },
+    {
+      "cliente": "Maria do Ceu",
+      "itens": [
+        {
+          "nome": "X-Burguer",
+          "quantidade": 3,
+          "preco": 18.5
+        },
+        {
+          "nome": "Batata Frita P",
+          "quantidade": 1,
+          "preco": 12
+        }
+      ],
+      "total": 67.5,
+      "status": "entregue",
+      "observacao": "",
+      "criadoEm": "2026-05-01T17:36:46.855Z",
+      "id": 4
+    },
+    {
+      "cliente": "Maria Joaquina",
+      "itens": [
+        {
+          "nome": "Pastel de Carne",
+          "quantidade": 1,
+          "preco": 8
+        }
+      ],
+      "total": 8,
+      "status": "entregue",
+      "observacao": "",
+      "criadoEm": "2026-05-01T21:53:00.020Z",
+      "id": 5
+    },
+    {
+      "cliente": "Jose Maria",
+      "itens": [
+        {
+          "nome": "Pastel de Carne",
+          "quantidade": 1,
+          "preco": 8
+        },
+        {
+          "nome": "Batata Frita P",
+          "quantidade": 1,
+          "preco": 12
+        }
+      ],
+      "total": 20,
+      "status": "entregue",
+      "observacao": "",
+      "criadoEm": "2026-05-01T22:16:24.160Z",
+      "id": 6
     }
   ],
   "cardapio": [
-    { "id": 1, "nome": "X-Burguer", "preco": 18.5, "categoria": "Lanches" },
-    { "id": 2, "nome": "X-Bacon", "preco": 22.0, "categoria": "Lanches" },
-    { "id": 3, "nome": "X-Salada", "preco": 20.0, "categoria": "Lanches" },
-    { "id": 4, "nome": "Pastel de Carne", "preco": 8.0, "categoria": "Salgados" },
-    { "id": 5, "nome": "Pastel de Queijo", "preco": 7.5, "categoria": "Salgados" },
-    { "id": 6, "nome": "Coxinha", "preco": 5.5, "categoria": "Salgados" },
-    { "id": 7, "nome": "Coca-Cola 350ml", "preco": 6.0, "categoria": "Bebidas" },
-    { "id": 8, "nome": "Suco de Laranja", "preco": 9.0, "categoria": "Bebidas" },
-    { "id": 9, "nome": "Água Mineral", "preco": 3.5, "categoria": "Bebidas" },
-    { "id": 10, "nome": "Vitamina de Banana", "preco": 10.0, "categoria": "Bebidas" },
-    { "id": 11, "nome": "Batata Frita P", "preco": 12.0, "categoria": "Porções" },
-    { "id": 12, "nome": "Batata Frita G", "preco": 18.0, "categoria": "Porções" }
+    {
+      "id": 1,
+      "nome": "X-Burguer",
+      "preco": 18.5,
+      "categoria": "Lanches"
+    },
+    {
+      "id": 2,
+      "nome": "X-Bacon",
+      "preco": 22,
+      "categoria": "Lanches"
+    },
+    {
+      "id": 3,
+      "nome": "X-Salada",
+      "preco": 20,
+      "categoria": "Lanches"
+    },
+    {
+      "id": 4,
+      "nome": "Pastel de Carne",
+      "preco": 8,
+      "categoria": "Salgados"
+    },
+    {
+      "id": 5,
+      "nome": "Pastel de Queijo",
+      "preco": 7.5,
+      "categoria": "Salgados"
+    },
+    {
+      "id": 6,
+      "nome": "Coxinha",
+      "preco": 5.5,
+      "categoria": "Salgados"
+    },
+    {
+      "id": 7,
+      "nome": "Coca-Cola 350ml",
+      "preco": 6,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": 8,
+      "nome": "Suco de Laranja",
+      "preco": 9,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": 9,
+      "nome": "Água Mineral",
+      "preco": 3.5,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": 10,
+      "nome": "Vitamina de Banana",
+      "preco": 10,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": 11,
+      "nome": "Batata Frita P",
+      "preco": 12,
+      "categoria": "Porções"
+    },
+    {
+      "id": 12,
+      "nome": "Batata Frita G",
+      "preco": 18,
+      "categoria": "Porções"
+    }
   ]
 }
